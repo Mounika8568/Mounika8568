@@ -1,14 +1,13 @@
-## Hi there 👋
 
 <div align="center">
 
-# Hey there! I'm Mounika Yalavarthi 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Mounika%20Yalavarthi&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Development%20Engineer&descAlignY=60&descSize=18" width="100%" />
 
-### Aspiring Software Development Engineer | CSE Undergraduate | Cyber Security
+### Computer Science Engineering | Cyber Security | 2028
 
-Building my skills in software development, problem-solving and technology.
+Building, Learning and Growing Every Day 🚀
 
-<img src="https://komarev.com/ghpvc/?username=Mounika8568&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views"/>
+<img src="https://komarev.com/ghpvc/?username=Mounika8568&label=Profile%20Views&color=blueviolet&style=for-the-badge" alt="Profile views"/>
 
 </div>
 
@@ -19,9 +18,10 @@ Building my skills in software development, problem-solving and technology.
 - 🎓 B.Tech Computer Science Engineering student at **KL University**
 - 🔐 Specialization in **Cyber Security**
 - 📚 Honors through Research
-- 💻 Interested in Software Engineering and problem-solving
-- 🌱 Currently learning Java and Data Structures & Algorithms
-- 🎯 Career Goal: Software Development Engineer
+- 📊 Current CGPA: **8.48**
+- 💻 Interested in Software Engineering and technical problem-solving
+- 🌱 Currently learning **Java, Data Structures and Algorithms**
+- 🎯 Aspiring Software Development Engineer
 - 🇮🇳 Based in India
 
 ## 🎓 Education
@@ -33,61 +33,72 @@ Building my skills in software development, problem-solving and technology.
 | Specialization | Cyber Security |
 | Program | Honors through Research |
 | Graduation Year | 2028 |
+| CGPA | **8.48** |
 | Location | Vijayawada, India |
+
+---
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+### Programming Languages
 
-![Java](https://img.shields.io/badge/Java-Learning-orange?style=for-the-badge&logo=openjdk)
-![Python](https://img.shields.io/badge/Python-Basic-blue?style=for-the-badge&logo=python)
-![JavaScript](https://img.shields.io/badge/JavaScript-Intermediate-yellow?style=for-the-badge&logo=javascript)
+<p>
+<img src="https://skillicons.dev/icons?i=java,python,js" />
+</p>
 
-**Frontend Development**
+### Frontend Development
 
-![HTML5](https://img.shields.io/badge/HTML5-orange?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-blue?style=for-the-badge&logo=css3)
-![React](https://img.shields.io/badge/React-blue?style=for-the-badge&logo=react)
-![Vite](https://img.shields.io/badge/Vite-purple?style=for-the-badge&logo=vite)
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite" />
+</p>
 
-**Backend & Database**
+### Backend & Database
 
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot-green?style=for-the-badge&logo=springboot)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-blue?style=for-the-badge&logo=postgresql)
-![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql)
+<p>
+<img src="https://skillicons.dev/icons?i=spring,postgres,mysql" />
+</p>
 
-**Tools**
+### Tools & Platforms
 
-![Git](https://img.shields.io/badge/Git-orange?style=for-the-badge&logo=git)
-![GitHub](https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github)
-![VS Code](https://img.shields.io/badge/VS%20Code-blue?style=for-the-badge&logo=visualstudiocode)
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker" />
+</p>
+
+---
 
 ## 🚀 Featured Projects
 
-### 1. CampusRide
-A campus transportation project focused on displaying bus routes and estimated arrival times.
+### 🚌 CampusRide
+
+A campus transportation project designed to display bus routes and estimated arrival times.
 
 **Technologies:** React, JavaScript, Vite
 
-### 2. Branch Optimizer
-A software development project with a dedicated frontend.
+### 🌿 Branch Optimizer
 
-**Technologies:** JavaScript, React, Vite
+A software development project with a dedicated frontend interface.
 
-Explore my repositories:
-[GitHub Repositories](https://github.com/Mounika8568?tab=repositories)
+**Technologies:** React, JavaScript, Vite
+
+Explore more projects:
+
+[![Repositories](https://img.shields.io/badge/Explore-My%20Repositories-blue?style=for-the-badge&logo=github)](https://github.com/Mounika8568?tab=repositories)
+
+---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Mounika8568&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Mounika8568&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mounika8568&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mounika8568&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
-## 🐍 Contribution Activity
+---
+
+## 🐍 My Contribution Activity
 
 <div align="center">
 
@@ -95,11 +106,17 @@ Explore my repositories:
 
 </div>
 
+---
+
 ## 🤝 Connect With Me
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mounika8568)
+<a href="https://github.com/Mounika8568">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<!-- Add your LinkedIn URL when ready -->
 
 </div>
 
@@ -109,22 +126,8 @@ Explore my repositories:
 
 ### ✨ Learning Every Day. Building Every Day. Growing Every Day. ✨
 
-**Thank you for visiting my profile!**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%" />
+
+**Thank you for visiting my profile! ❤️**
 
 </div>
-
-
-<!--
-**Mounika8568/Mounika8568** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
